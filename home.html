@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Inicio - Recepción</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="manifest" href="manifest.json" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1 id="titulo">Bienvenida recepción</h1>
+
+    <button id="btn-logout">Cerrar sesión</button>
+  </div>
+
+  <script>
+    const recep = JSON.parse(localStorage.getItem("recepcionista"));
+
+    if (!recep) {
+      window.location.href = "login.html";
+    } else {
+      const titulo = document.getElementById("titulo");
+      titulo.textContent = "Bienvenido, " + recep.nombre + " (Recepción)";
+    }
+
+    document.getElementById("btn-logout").addEventListener("click", () => {
+      localStorage.removeItem("recepcionista");
+      window.location.href = "login.html";
+    });
+  </script>
+</body>
+</html>
+

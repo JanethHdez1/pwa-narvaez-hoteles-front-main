@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login - PWA Narváez</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="manifest" href="manifest.json" />
+
+  <!-- SweetAlert para alertas bonitas -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script src="app.js" defer></script>
+  <script src="env.js" defer></script>
+  <script src="js/login.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Login Recepción</h2>
+
+    <input id="usuario" placeholder="Usuario" autocomplete="username" />
+    <input id="password" placeholder="Contraseña" type="password" autocomplete="current-password" />
+
+    <button id="btn-login">Ingresar</button>
+  </div>
+</body>
+</html>

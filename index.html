@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>PWA Narváez Hoteles</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="manifest" href="manifest.json" />
+  <script src="app.js" defer></script>
+
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <h3>Cargando...</h3>
+
+  <script>
+    const recep = localStorage.getItem("recepcionista");
+    // Más adelante también camarera:
+    // const cama = localStorage.getItem("camarera");
+
+    if (recep) {
+      window.location.href = "home.html";
+    } else {
+      window.location.href = "login.html";
+    }
+  </script>
+</body>
+</html>
